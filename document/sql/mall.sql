@@ -4,7 +4,7 @@
  Source Server         : localhost
  Source Server Type    : MySQL
  Source Server Version : 50719
- Source Host           : localhost:3306
+ Source Host           : localhost:13306
  Source Schema         : mall
 
  Target Server Type    : MySQL
