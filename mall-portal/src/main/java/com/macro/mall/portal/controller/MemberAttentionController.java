@@ -14,7 +14,6 @@ import org.springframework.web.bind.annotation.*;
 
 /**
  * 会员品牌关注管理Controller
- * Created by macro on 2018/8/2.
  */
 @Controller
 @Api(tags = "MemberAttentionController")

@@ -17,7 +17,6 @@ import java.util.List;
 
 /**
  * 商品品牌管理Controller
- * Created by macro on 2018/4/26.
  */
 @Controller
 @Api(tags = "PmsBrandController")

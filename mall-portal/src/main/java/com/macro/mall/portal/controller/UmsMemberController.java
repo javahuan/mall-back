@@ -21,7 +21,6 @@ import java.util.Map;
 
 /**
  * 会员管理Controller
- * Created by macro on 2018/8/3.
  */
 @Controller
 @Api(tags = "UmsMemberController")

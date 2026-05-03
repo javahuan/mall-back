@@ -10,7 +10,6 @@ import java.util.Collection;
 
 /**
  * SpringSecurity需要的用户信息封装类
- * Created by macro on 2018/8/3.
  */
 public class MemberDetails implements UserDetails {
     private final UmsMember umsMember;
